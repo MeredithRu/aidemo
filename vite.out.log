@@ -1,0 +1,39 @@
+
+> ai-infra-decision-copilot@0.0.0 dev
+> vite --host 127.0.0.1
+
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m367[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m5173[22m/[39m
+[2m09:23:10[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/styles.css[22m
+[2m09:23:10[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m09:34:06[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/styles.css[22m
+[2m09:55:34[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/styles.css[22m
+[2m09:55:55[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/styles.css[22m
+[2m09:55:55[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/styles.css[22m
+[2m09:57:09[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AnalysisModule.jsx, /src/styles.css[22m
+[2m10:03:29[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/styles.css[22m
+[2m10:05:06[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/styles.css[22m
+[2m10:09:18[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/styles.css[22m
+[2m10:13:27[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/styles.css[22m
+[2m10:13:40[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AnalysisModule.jsx, /src/styles.css[22m
+[2m10:34:25[22m [36m[1m[vite][22m[39m [32mvite.config.js changed, restarting server...[39m
+[2m10:34:25[22m [36m[1m[vite][22m[39m server restarted.
+[2m10:49:46[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/styles.css[22m
+[2m20:02:48[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/styles.css[22m
+[2m20:03:09[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/styles.css[22m
+[2m20:05:08[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+Re-optimizing dependencies because lockfile has changed
+[2m20:05:08[22m [36m[1m[vite][22m[39m server restarted.
+[2m20:06:25[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+[2m20:06:25[22m [36m[1m[vite][22m[39m server restarted.
+[2m20:23:41[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+[2m20:23:41[22m [36m[1m[vite][22m[39m server restarted.
+[2m20:30:54[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+[2m20:30:54[22m [36m[1m[vite][22m[39m server restarted.
+[2m20:40:33[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/styles.css[22m
+[2m20:41:05[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+[2m20:41:05[22m [36m[1m[vite][22m[39m server restarted.
+[2m20:45:21[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/styles.css[22m
+[2m00:04:24[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/styles.css[22m

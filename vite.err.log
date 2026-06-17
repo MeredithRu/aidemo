@@ -1,0 +1,9 @@
+[2m19:56:29[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/analyze[39m
+Error: connect ECONNREFUSED 127.0.0.1:3001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+[2m19:57:15[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/analyze[39m
+Error: connect ECONNREFUSED 127.0.0.1:3001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
+[2m20:04:22[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/analyze[39m
+Error: connect ECONNREFUSED 127.0.0.1:3001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1705:16)
